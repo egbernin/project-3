@@ -95,7 +95,7 @@ colSums(is.na(clean_data))
 *Saving the full dataset for later use*.
 
 ```{r}
-save(clean_data, file = 'clean_data.RData')
+# save(clean_data, file = 'clean_data.RData')
 ```
 
 *I am going to be predicting the **Price** variable with my model. I am choosing this variable because, in a housing market, it seems to me that the price of the houses is the aspect that professionals in this field would want to accurately predict, as that is the variable that potential buyers are going to focus the most on. I will be using the rest of the variables in the **clean_data** object as predictors.*
@@ -276,7 +276,7 @@ last_fit_results
 *Saving the **tree_final** model for later use.*
 
 ```{r}
-save(tree_final, file = 'tree_final.RData')
+# save(tree_final, file = 'tree_final.RData')
 ```
 
 *Fitting the best model to the full data set*
